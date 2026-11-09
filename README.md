@@ -9,3 +9,13 @@
 
 
 <img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/97f3ebca-1c56-4f1e-9cdb-7d4bbb4c047b" />
+
+
+## this is an edit to the local repository
+ -now we are going to commit
+
+## Goals for This Workshop
+
+- Learn the basics of version control
+- Collaborate with others using GitHub
+- Build confidence with git workflows
