@@ -1,5 +1,5 @@
 # git-intro-LondonAlma
-# About me
+# About me (and intro)
 
 -I am studying Archaeology at Uni Tuebingen
 
